@@ -1,0 +1,62 @@
+.card-login{
+    width: 380px;
+    padding: 40px;
+    border-radius: 20px;
+
+    /* GLASS EFFECT */
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+
+    color: white;
+}
+.kunai-icon{
+    width: 20px;      /* laki ng text */
+    height: 20px;
+    vertical-align: middle;
+    margin-left: 5px;
+}
+.form-control {
+  display: block;
+  width: 100%;
+  padding: 0.8555rem 1rem;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 1.375;
+  color: var(--bs-heading-color);
+  appearance: none;
+  background-color: transparent;
+  background-clip: padding-box;
+  border: 1px solid color-mix(in sRGB, var(--bs-base-color) 22%, var(--bs-paper-bg));
+  border-radius: var(--bs-border-radius);
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+.form-control:focus {
+  color: var(--bs-heading-color);
+  background-color: transparent;
+  border-color: rgb(243, 66, 66);
+  outline: 0;
+  box-shadow: none;
+}
+
+.form-control {
+  
+  color: var(--bs-heading-color);
+  appearance: none;
+  background-color: transparent;
+  background-clip: padding-box;
+  border: 1px solid color-mix(in sRGB, var(--bs-base-color) 22%, var(--bs-paper-bg));
+  
+}
+.input-group:focus{ 
+  color: var(--bs-heading-color);
+  background-color: transparent;
+  border-color: rgb(243, 66, 66);
+  outline: 0;
+  box-shadow: none;
+
+}

@@ -1,0 +1,164 @@
+
+.card-title{
+    color: #2c3e50 !important; /* dark soft blue */
+    font-family: tahoma !important;
+    font-weight: 20px;
+}
+
+.card{
+    background-color: #ffffff !important;
+    color: #2c3e50 !important;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    border-radius: 10px;
+}
+
+.menu-inner{
+    background-color: #ECECEC !important;
+    border-right: 2px solid #e3e8ef !important;
+    border-top: 2px solid #e3e8ef !important;
+}
+
+th{
+    background: #ff6b6b !important; /* soft red accent */
+    color: white !important;
+}
+
+.menu-header-text {
+    color: #34495e !important;
+}
+
+.menu-link{
+    color: #34495e !important;
+}
+
+.menu-link:hover{
+    color: #ffffff !important;
+    background-color: #ff6b6b !important;
+}
+
+#layout-navbar{
+    background-color: #ffffff !important;
+}
+
+.navbar-nav{
+    background-color: #ECECEC;
+    color: #3498db !important;
+    border-radius: 20px !important;
+    width: 15% !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+body{
+    background-color: #f8fafc !important; /* light clean background */
+}
+
+
+.menu-item.active > .menu-link:not(.menu-toggle) {
+  background: linear-gradient(
+      270deg,
+      #ffe5e5 0%,
+      #ff6b6b 100%
+  ) !important;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  color: #ffffff !important;
+}
+
+
+.btn{
+    background-color: rgb(243, 66, 66) !important;
+    border: none !important;
+}
+
+.btn:hover{
+    background-color: whitesmoke !important;
+    color: red !important;
+}
+
+.imahe{
+    margin-left: -25px;   /* space sa kaliwa pero wala namang space*/
+    width: 260px !important;        /* size ng logo, adjust kung gusto mo kupal! */
+    height: auto !important; 
+    border-right: 2px solid #1E90FF !important;
+
+}
+
+.authentication-wrapper{ /* BODY SA LOGIN ITO. TANDAAN MO KUPAL */
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+
+    background-image: url("../img/backgrounds/background.jpg") !important;
+    background-size: cover;        /* buong screen */
+    background-position: center;   /* gitna */
+    background-repeat: no-repeat;  /* walang ulit */
+    background-attachment: fixed;
+}
+
+.ewan:hover{
+    color: skyblue !important;
+    text-decoration: underline;
+}
+
+.category-table th:first-child,
+.category-table td:first-child {
+    width: 75%;
+}
+
+.category-table th:last-child,
+.category-table td:last-child {
+    width: 5%;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.btnn {
+  --bs-btn-padding-x: 1.125rem;
+  --bs-btn-padding-y: 0.4806rem;
+  --bs-btn-font-family: ;
+  --bs-btn-font-size: 0.9375rem;
+  --bs-btn-font-weight: 500;
+  --bs-btn-line-height: 1.375;
+  --bs-btn-color: var(--bs-body-color);
+  --bs-btn-bg: transparent;
+  --bs-btn-border-width: 1px;
+  --bs-btn-box-shadow: 0 0.125rem 0.25rem 0 rgba(46, 38, 61, 0.16);
+  --bs-btn-disabled-opacity: 0.45;
+  --bs-btn-focus-box-shadow: 0 0 0 0.05rem rgba(var(--bs-btn-focus-shadow-rgb), .5);
+  display: inline-block;
+  padding: var(--bs-btn-padding-y) var(--bs-btn-padding-x);
+  font-family: var(--bs-btn-font-family);
+  font-size: var(--bs-btn-font-size);
+  font-weight: var(--bs-btn-font-weight);
+  line-height: var(--bs-btn-line-height);
+  color: var(--bs-btn-color);
+  text-align: center;
+  vertical-align: middle;
+  cursor: pointer;
+  user-select: none;
+  
+  border-radius: var(--bs-btn-border-radius);
+  background-color: var(--bs-btn-bg);
+  transition: all 0.2s ease-in-out;
+}
+.btn-outline-danger {
+    --bs-btn-color: #fff;
+    --bs-btn-border-color: var(--bs-danger);
+    --bs-btn-hover-color: var(--bs-danger);
+    --bs-btn-hover-bg: 
+color-mix(in sRGB, var(--bs-paper-bg) 92%, var(--bs-danger));
+    --bs-btn-hover-border-color: var(--bs-btn-border-color);
+    --bs-btn-active-color: var(--bs-danger);
+    --bs-btn-active-bg: 
+color-mix(in sRGB, var(--bs-paper-bg) 92%, var(--bs-danger));
+    --bs-btn-active-border-color: var(--bs-btn-border-color);
+    --bs-btn-disabled-color: var(--bs-danger);
+    --bs-btn-disabled-border-color: var(--bs-danger);
+    --bs-btn-group-border-color: var(--bs-danger);
+    --bs-btn-waves-effect-color: var(--bs-danger-rgb);
+}
+.btn[class*=btn-outline-] {
+    --bs-btn-box-shadow: none;
+    --bs-btn-focus-box-shadow: none;
+    --bs-btn-active-shadow: none;
+    --bs-btn-color:white;
+}
